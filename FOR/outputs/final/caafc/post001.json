@@ -1,0 +1,48 @@
+{
+  "post_id": "post001",
+  "config": "caafc",
+  "ground_truth": "genuine",
+  "image_file": "post001.png",
+  "verdict": "needs_human_review",
+  "confidence": null,
+  "confidence_note": "Heuristic score from rule-based checks. Not a calibrated probability.",
+  "explanation": "Verdict: needs human review. The system could not reach a verdict it can stand behind. Some claims lacked enough evidence to decide. Claim 1 (\"Executive Secretary Ralph Recto will head the first-ever National AI Council.\") could not be confirmed or contradicted using the whitelisted sources.",
+  "explanation_source": "template",
+  "explanation_note": null,
+  "claims": [
+    {
+      "claim": "Executive Secretary Ralph Recto will head the first-ever National AI Council.",
+      "verdict": "not_enough_evidence",
+      "sources": [],
+      "note": ""
+    }
+  ],
+  "sources": [],
+  "visual_context": {
+    "scene_description": "The image features a person in a white shirt against a blue hexagonal background with digital icons related to technology and AI. The person is smiling and appears to be the focus of the image. The text at the bottom identifies the person as Executive Secretary Ralph Recto and mentions his role in heading the first-ever National AI Council.",
+    "imitated_source": "BITPINAS",
+    "caption_image_relation": "consistent",
+    "relation_reason": "The image and the caption both highlight Executive Secretary Ralph Recto's appointment to lead the National AI Council, which is consistent with the information provided in the caption."
+  },
+  "risk_register": {
+    "risk_factors": [],
+    "hazardous_situations": [],
+    "harms_exposed": [],
+    "harms_prevented_by_gate": [],
+    "adversarial_signals": []
+  },
+  "gate": "insufficient_basis",
+  "abstain_reason": "Some claims lacked enough evidence to decide.",
+  "flags": [],
+  "caption": "Executive Secretary Ralph Recto has been tapped to head a newly created, 12-member inter-agency body overseeing government artificial intelligence projects after President Ferdinand Marcos Jr. signed Executive Order 131 on November 12, 2026.",
+  "ocr_text": "ANT Ning (7\nNg / “J\nN\nol.\n— _ .\ne7“ be N\n- B,,\nEXECUTIVE SECRETARY RALPH\nRECTO TO HEAD FIRST-EVER\nNATIONAL Al COUNCIL\nBO BITPINAS",
+  "latency_seconds": {
+    "ocr": 4.94,
+    "vlm": 53.78,
+    "caafc": 9.05,
+    "explanation": 0.0,
+    "total": 67.77
+  },
+  "notice": "Automated screening result from a local AI pipeline. It can be wrong and is not an endorsement. Check the cited sources before sharing or acting on it.",
+  "_guard_hash": "8d70fb8aa6428b2c629226c30ae2ab3bfe7b46bb"
+}

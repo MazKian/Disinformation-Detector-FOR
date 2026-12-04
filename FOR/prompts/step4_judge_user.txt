@@ -1,0 +1,12 @@
+Check the claim against the evidence.
+
+[[CLAIM_START]]
+{{CLAIM}}
+[[CLAIM_END]]
+
+Statements to check, in chronological order:
+{{STATEMENTS}}
+
+[[EVIDENCE_START]]
+{{EVIDENCE}}
+[[EVIDENCE_END]]

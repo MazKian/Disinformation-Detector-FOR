@@ -1,0 +1,131 @@
+{
+  "claims": [
+    {
+      "claim": "Executive Secretary Ralph Recto will head the first-ever National AI Council.",
+      "statements": [
+        {
+          "text": "Executive Secretary Ralph Recto will head the first-ever National AI Council.",
+          "when": "unknown"
+        },
+        {
+          "text": "Executive Secretary Ralph Recto will head the National AI Council.",
+          "when": "unknown"
+        },
+        {
+          "text": "Ralph Recto will head the National AI Council.",
+          "when": "unknown"
+        },
+        {
+          "text": "National AI Council",
+          "when": "unknown"
+        }
+      ],
+      "queries": [
+        "Executive Secretary Ralph Recto National AI Council",
+        "Executive Sekretary Ralph Recto National AI Council",
+        "Ralph Recto National AI Council"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.philstar.com/business/2026/11/05/2567858/asean-summit-and-international-trade",
+          "domain": "philstar.com",
+          "source_name": "The Philippine Star",
+          "title": "ASEAN Summit and international trade | Philstar.com",
+          "date": "2026-11-05",
+          "passage": "President Marcos and various Cabinet officials led by Executive Secretary Ralph Recto, who is the chairman the ASEAN National Organizing Council, should be super busy now in the preparations. Being an economics guy, Mr. Recto will likely make trade and commerce, investments and AI among the key agenda on those important days.",
+          "origin": "page",
+          "score": 0.67,
+          "id": "E1"
+        },
+        {
+          "url": "https://www.philstar.com/business/2026/10/22/2564825/asean-summit-and-energy-security",
+          "domain": "philstar.com",
+          "source_name": "The Philippine Star",
+          "title": "ASEAN Summit and energy security | Philstar.com",
+          "date": "2026-10-22",
+          "passage": "Last Tuesday, Executive Secretary Ralph Recto, the chairman the ASEAN National Organizing Council, announced the preparations of the Philippine government, saying that “with 20 heads of state in attendance, this is a meeting with a million moving parts, from convoys to conferences, from agenda to attractions to be visited, from security to seat plans, so failure on our part is not an option… we are trying to blend the Filipino’s charming fiesta hospitality with the serious business that will yield peace, progress and prosperity.”",
+          "origin": "page",
+          "score": 0.67,
+          "id": "E2"
+        },
+        {
+          "url": "https://www.gmanetwork.com/news/money/economy/992246/ph-semiconductor-ai-hub/story",
+          "domain": "gmanetwork.com",
+          "source_name": "GMA News",
+          "title": "Marcos pushing for investment package to make PH as semicon, AI center, Recto says | GMA News Online",
+          "date": "2026-06-22",
+          "passage": "In a statement over the weekend, Executive Secretary Ralph Recto said Marcos has attached “a high national priority” in drawing in these high-impact industries “so that Filipinos can benefit from great jobs, technology transfer and economic boost.”",
+          "origin": "page",
+          "score": 0.56,
+          "id": "E3"
+        },
+        {
+          "url": "https://www.pna.gov.ph/article/ph-eyes-higher-value-electronics-investments-amid-export-growth",
+          "domain": "pna.gov.ph",
+          "source_name": "Philippine News Agency",
+          "title": "PH eyes higher-value electronics investments amid export growth | Philippine News Agency",
+          "date": "2026-10-26",
+          "passage": "Executive Secretary Ralph Recto, chair of the Semiconductor and Electronics Industry Advisory Council, said electronics accounted for USD37.1 billion of exports January to August, up 26.2 percent from the same period last year.",
+          "origin": "page",
+          "score": 0.56,
+          "id": "E4"
+        },
+        {
+          "url": "https://www.pna.gov.ph/article/ph-eyes-higher-value-electronics-investments-amid-export-growth",
+          "domain": "pna.gov.ph",
+          "source_name": "Philippine News Agency",
+          "title": "PH eyes higher-value electronics investments amid export growth | Philippine News Agency",
+          "date": "2026-10-26",
+          "passage": "Executive Secretary Ralph Recto (Photo courtesy of Ralph Recto Facebook)",
+          "origin": "page",
+          "score": 0.44,
+          "id": "E5"
+        },
+        {
+          "url": "https://www.philstar.com/headlines/2026/10/21/2564729/marcos-japan-pm-discuss-bilateral-ties-asean-summit",
+          "domain": "philstar.com",
+          "source_name": "The Philippine Star",
+          "title": "Marcos, Japan PM discuss bilateral ties, ASEAN Summit | Philstar.com",
+          "date": "2026-10-21",
+          "passage": "Meanwhile, Executive Secretary Ralph Recto said preparations for the ASEAN Summit are “time on target.”",
+          "origin": "page",
+          "score": 0.44,
+          "id": "E6"
+        },
+        {
+          "url": "https://www.philstar.com/headlines/2026/10/21/2564729/marcos-japan-pm-discuss-bilateral-ties-asean-summit",
+          "domain": "philstar.com",
+          "source_name": "The Philippine Star",
+          "title": "Marcos, Japan PM discuss bilateral ties, ASEAN Summit | Philstar.com",
+          "date": "2026-10-21",
+          "passage": "Recto, who chairs the ASEAN National Organizing Council, presided over a command conference on Monday.",
+          "origin": "page",
+          "score": 0.33,
+          "id": "E7"
+        },
+        {
+          "url": "https://www.gmanetwork.com/news/money/economy/992246/ph-semiconductor-ai-hub/story",
+          "domain": "gmanetwork.com",
+          "source_name": "GMA News",
+          "title": "Marcos pushing for investment package to make PH as semicon, AI center, Recto says | GMA News Online",
+          "date": "2026-06-22",
+          "passage": "The Executive Secretary also cited Texas Instruments Philippines as “a pioneer and an innovator.”",
+          "origin": "page",
+          "score": 0.22,
+          "id": "E8"
+        }
+      ],
+      "search_errors": [],
+      "verdict": "not_enough_evidence",
+      "reasoning": "The evidence passages do not provide any information about the formation of a National AI Council or the appointment of Executive Secretary Ralph Recto to head such a council. The passages are focused on the preparations for the ASEAN Summit and related activities, and do not mention the National AI Council or its leadership. Therefore, there is not enough evidence to support or refute the claim.",
+      "cited_evidence_ids": [],
+      "notes": []
+    }
+  ],
+  "mismatch_flag": false,
+  "preliminary_verdict": "needs_human_review",
+  "preliminary_reason": "Some claims lacked enough evidence to decide.",
+  "seconds": 9.05,
+  "post_id": "post001",
+  "ground_truth": "genuine"
+}

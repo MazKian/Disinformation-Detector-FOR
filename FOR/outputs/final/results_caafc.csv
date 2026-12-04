@@ -1,0 +1,2 @@
+﻿post_id,config,ground_truth,verdict,confidence,gate,explanation_source,risk_factors,hazards,harms_exposed,flags,latency_total
+post001,caafc,genuine,needs_human_review,,insufficient_basis,template,,,,,67.77

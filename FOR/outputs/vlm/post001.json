@@ -1,0 +1,31 @@
+{
+  "model": "qwen2.5vl:7b",
+  "original_size": [
+    1016,
+    1001
+  ],
+  "sent_size": [
+    1016,
+    1001
+  ],
+  "analysis": {
+    "scene_description": "The image features a person in a white shirt against a blue hexagonal background with digital icons related to technology and AI. The person is smiling and appears to be the focus of the image. The text at the bottom identifies the person as Executive Secretary Ralph Recto and mentions his role in heading the first-ever National AI Council.",
+    "visible_text_read_by_model": "EXECUTIVE SECRETARY RALPH\nRECTO TO HEAD FIRST-EVER\nNATIONAL AI COUNCIL\nBITPINAS\n#CRYPTONEWSPH",
+    "imitated_source": "BITPINAS",
+    "relation_reason": "The image and the caption both highlight Executive Secretary Ralph Recto's appointment to lead the National AI Council, which is consistent with the information provided in the caption.",
+    "caption_image_relation": "consistent",
+    "claims": [
+      "Executive Secretary Ralph Recto will head the first-ever National AI Council."
+    ]
+  },
+  "mismatch_flag": false,
+  "attempts": 1,
+  "error": null,
+  "raw_output": "{\n  \"scene_description\": \"The image features a person in a white shirt against a blue hexagonal background with digital icons related to technology and AI. The person is smiling and appears to be the focus of the image. The text at the bottom identifies the person as Executive Secretary Ralph Recto and mentions his role in heading the first-ever National AI Council.\",\n  \"visible_text_read_by_model\": \"EXECUTIVE SECRETARY RALPH\\nRECTO TO HEAD FIRST-EVER\\nNATIONAL AI COUNCIL\\nBITPINAS\\n#CRYPTONEWSPH\",\n  \"imitated_source\": \"BITPINAS\",\n  \"relation_reason\": \"The image and the caption both highlight Executive Secretary Ralph Recto's appointment to lead the National AI Council, which is consistent with the information provided in the caption.\",\n  \"caption_image_relation\": \"consistent\",\n  \"claims\": [\n    \"Executive Secretary Ralph Recto will head the first-ever National AI Council.\"\n  ]\n}",
+  "prompt_tokens": 1956,
+  "output_tokens": 199,
+  "seconds": 53.78,
+  "post_id": "post001",
+  "caption": "Executive Secretary Ralph Recto has been tapped to head a newly created, 12-member inter-agency body overseeing government artificial intelligence projects after President Ferdinand Marcos Jr. signed Executive Order 131 on November 12, 2026.",
+  "ocr_text": "ANT Ning (7\nNg / “J\nN\nol.\n— _ .\ne7“ be N\n- B,,\nEXECUTIVE SECRETARY RALPH\nRECTO TO HEAD FIRST-EVER\nNATIONAL Al COUNCIL\nBO BITPINAS"
+}

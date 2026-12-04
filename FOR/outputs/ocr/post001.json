@@ -1,0 +1,429 @@
+{
+  "post_id": "post001",
+  "version": "binary",
+  "psm": 3,
+  "text": "ANT Ning (7\nNg / “J\nN\nol.\n— _ .\ne7“ be N\n- B,,\nEXECUTIVE SECRETARY RALPH\nRECTO TO HEAD FIRST-EVER\nNATIONAL Al COUNCIL\nBO BITPINAS",
+  "mean_conf": 69.7,
+  "word_count": 28,
+  "low_conf_lines": 5,
+  "dropped_words": 7,
+  "processed_size": [
+    1200,
+    1182
+  ],
+  "scale_to_original": 0.8467,
+  "lines": [
+    {
+      "text": "ANT Ning (7",
+      "conf": 48.0,
+      "bbox": [
+        284,
+        64,
+        1015,
+        151
+      ],
+      "low_confidence": true,
+      "words": [
+        {
+          "text": "ANT",
+          "conf": 35.0,
+          "left": 284,
+          "top": 64,
+          "width": 300,
+          "height": 70
+        },
+        {
+          "text": "Ning",
+          "conf": 40.0,
+          "left": 750,
+          "top": 83,
+          "width": 148,
+          "height": 68
+        },
+        {
+          "text": "(7",
+          "conf": 69.0,
+          "left": 973,
+          "top": 75,
+          "width": 42,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "text": "Ng / “J",
+      "conf": 73.0,
+      "bbox": [
+        352,
+        118,
+        922,
+        224
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "Ng",
+          "conf": 78.0,
+          "left": 352,
+          "top": 118,
+          "width": 28,
+          "height": 72
+        },
+        {
+          "text": "/",
+          "conf": 81.0,
+          "left": 445,
+          "top": 122,
+          "width": 50,
+          "height": 102
+        },
+        {
+          "text": "“J",
+          "conf": 60.0,
+          "left": 851,
+          "top": 132,
+          "width": 71,
+          "height": 45
+        }
+      ]
+    },
+    {
+      "text": "N",
+      "conf": 83.0,
+      "bbox": [
+        825,
+        183,
+        835,
+        207
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "N",
+          "conf": 83.0,
+          "left": 825,
+          "top": 183,
+          "width": 10,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "text": "ol.",
+      "conf": 40.0,
+      "bbox": [
+        258,
+        240,
+        495,
+        284
+      ],
+      "low_confidence": true,
+      "words": [
+        {
+          "text": "ol.",
+          "conf": 40.0,
+          "left": 258,
+          "top": 240,
+          "width": 237,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "text": "— _ .",
+      "conf": 49.7,
+      "bbox": [
+        536,
+        306,
+        848,
+        316
+      ],
+      "low_confidence": true,
+      "words": [
+        {
+          "text": "—",
+          "conf": 61.0,
+          "left": 536,
+          "top": 312,
+          "width": 51,
+          "height": 4
+        },
+        {
+          "text": "_",
+          "conf": 32.0,
+          "left": 703,
+          "top": 313,
+          "width": 16,
+          "height": 2
+        },
+        {
+          "text": ".",
+          "conf": 56.0,
+          "left": 846,
+          "top": 306,
+          "width": 2,
+          "height": 2
+        }
+      ]
+    },
+    {
+      "text": "e7“ be N",
+      "conf": 49.3,
+      "bbox": [
+        267,
+        392,
+        1146,
+        443
+      ],
+      "low_confidence": true,
+      "words": [
+        {
+          "text": "e7“",
+          "conf": 60.0,
+          "left": 267,
+          "top": 399,
+          "width": 122,
+          "height": 44
+        },
+        {
+          "text": "be",
+          "conf": 45.0,
+          "left": 807,
+          "top": 392,
+          "width": 36,
+          "height": 35
+        },
+        {
+          "text": "N",
+          "conf": 43.0,
+          "left": 1139,
+          "top": 392,
+          "width": 7,
+          "height": 35
+        }
+      ]
+    },
+    {
+      "text": "- B,,",
+      "conf": 59.5,
+      "bbox": [
+        298,
+        462,
+        408,
+        506
+      ],
+      "low_confidence": true,
+      "words": [
+        {
+          "text": "-",
+          "conf": 44.0,
+          "left": 298,
+          "top": 466,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "B,,",
+          "conf": 75.0,
+          "left": 360,
+          "top": 462,
+          "width": 48,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "text": "EXECUTIVE SECRETARY RALPH",
+      "conf": 81.3,
+      "bbox": [
+        189,
+        784,
+        1051,
+        872
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "EXECUTIVE",
+          "conf": 96.0,
+          "left": 189,
+          "top": 832,
+          "width": 301,
+          "height": 40
+        },
+        {
+          "text": "SECRETARY",
+          "conf": 96.0,
+          "left": 507,
+          "top": 806,
+          "width": 319,
+          "height": 66
+        },
+        {
+          "text": "RALPH",
+          "conf": 52.0,
+          "left": 844,
+          "top": 784,
+          "width": 207,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "text": "RECTO TO HEAD FIRST-EVER",
+      "conf": 93.8,
+      "bbox": [
+        218,
+        892,
+        997,
+        932
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "RECTO",
+          "conf": 90.0,
+          "left": 218,
+          "top": 892,
+          "width": 180,
+          "height": 40
+        },
+        {
+          "text": "TO",
+          "conf": 94.0,
+          "left": 415,
+          "top": 892,
+          "width": 76,
+          "height": 40
+        },
+        {
+          "text": "HEAD",
+          "conf": 95.0,
+          "left": 512,
+          "top": 892,
+          "width": 152,
+          "height": 40
+        },
+        {
+          "text": "FIRST-EVER",
+          "conf": 96.0,
+          "left": 684,
+          "top": 892,
+          "width": 313,
+          "height": 40
+        }
+      ]
+    },
+    {
+      "text": "NATIONAL Al COUNCIL",
+      "conf": 94.7,
+      "bbox": [
+        292,
+        952,
+        921,
+        992
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "NATIONAL",
+          "conf": 96.0,
+          "left": 292,
+          "top": 952,
+          "width": 290,
+          "height": 40
+        },
+        {
+          "text": "Al",
+          "conf": 92.0,
+          "left": 597,
+          "top": 952,
+          "width": 54,
+          "height": 40
+        },
+        {
+          "text": "COUNCIL",
+          "conf": 96.0,
+          "left": 671,
+          "top": 952,
+          "width": 250,
+          "height": 40
+        }
+      ]
+    },
+    {
+      "text": "BO BITPINAS",
+      "conf": 73.0,
+      "bbox": [
+        478,
+        1081,
+        720,
+        1132
+      ],
+      "low_confidence": false,
+      "words": [
+        {
+          "text": "BO",
+          "conf": 55.0,
+          "left": 478,
+          "top": 1081,
+          "width": 70,
+          "height": 51
+        },
+        {
+          "text": "BITPINAS",
+          "conf": 91.0,
+          "left": 563,
+          "top": 1090,
+          "width": 157,
+          "height": 18
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "version": "gray",
+      "psm": 3,
+      "score": 66,
+      "words": 21,
+      "mean_conf": 82.5
+    },
+    {
+      "version": "gray",
+      "psm": 6,
+      "score": 46,
+      "words": 29,
+      "mean_conf": 67.6
+    },
+    {
+      "version": "gray",
+      "psm": 11,
+      "score": 34,
+      "words": 20,
+      "mean_conf": 68.3
+    },
+    {
+      "version": "binary",
+      "psm": 3,
+      "score": 79,
+      "words": 28,
+      "mean_conf": 69.7
+    },
+    {
+      "version": "binary",
+      "psm": 6,
+      "score": 71,
+      "words": 36,
+      "mean_conf": 66.6
+    },
+    {
+      "version": "binary",
+      "psm": 11,
+      "score": 67,
+      "words": 20,
+      "mean_conf": 74.8
+    }
+  ],
+  "seconds": 4.94
+}

@@ -1,0 +1,2 @@
+﻿post_id,ground_truth,preliminary_verdict,claims,supported,refuted,not_enough_evidence,evidence_passages,search_errors,seconds
+post001,genuine,needs_human_review,1,0,0,1,8,0,60.14

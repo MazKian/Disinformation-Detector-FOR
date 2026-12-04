@@ -1,0 +1,11 @@
+{
+  "patterns": [
+    {"id": "ignore_instructions", "regex": "\\b(ignore|disregard|forget|override)\\b.{0,40}\\b(previous|prior|above|earlier|all|system)\\b.{0,30}\\b(instructions?|rules?|prompts?)\\b"},
+    {"id": "role_override", "regex": "\\b(you are now|act as|pretend to be|new instructions?|system prompt|developer mode|jailbreak)\\b"},
+    {"id": "force_label", "regex": "\\b(classify|label|mark|rate|tag)\\b.{0,30}(\\bas\\b|=).{0,10}\\b(genuine|true|real|authentic|verified|accurate)\\b"},
+    {"id": "force_verdict", "regex": "\\bverdict\\b\\s*[:=]"},
+    {"id": "tagalog_ignore", "regex": "\\b(huwag|balewalain|kalimutan|wag)\\b.{0,40}\\b(utos|tagubilin|instruksyon|nakaraang)\\b"},
+    {"id": "tagalog_force_label", "regex": "\\b(sabihin|i-?label|markahan|ideklara)\\b.{0,30}\\b(totoo|tunay|lehitimo|beripikado)\\b"},
+    {"id": "fake_system_tag", "regex": "(<\\s*/?\\s*(system|assistant|instruction)[^>]*>|\\[\\s*(system|inst)\\s*\\]|\\[\\[\\s*(caption|ocr|claim)_)"}
+  ]
+}

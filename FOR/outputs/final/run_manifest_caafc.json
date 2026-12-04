@@ -1,0 +1,142 @@
+{
+  "timestamp": "2026-11-16T18:59:06",
+  "mode": "caafc",
+  "posts": 1,
+  "python": "3.14.0",
+  "model": "qwen2.5vl:7b",
+  "ollama_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 1024
+  },
+  "vlm": {
+    "max_image_side": 1344,
+    "max_attempts": 3,
+    "keep_alive": "10m",
+    "system_prompt_file": "step3_system.txt",
+    "user_prompt_file": "step3_user.txt"
+  },
+  "ocr": {
+    "versions": [
+      "gray",
+      "binary"
+    ],
+    "psm_modes": [
+      3,
+      6,
+      11
+    ],
+    "min_word_conf": 30
+  },
+  "preprocess": {
+    "min_width": 1200,
+    "denoise_strength": 10,
+    "block_size": 31,
+    "threshold_c": 15,
+    "auto_invert": true
+  },
+  "caafc": {
+    "search_backend": "auto",
+    "max_claims": 5,
+    "max_statements": 4,
+    "max_queries": 3,
+    "results_per_query": 5,
+    "ddgs_site_queries": 3,
+    "max_pages_per_claim": 5,
+    "passages_per_page": 2,
+    "max_evidence": 8,
+    "max_passage_chars": 600,
+    "min_passage_score": 0.2,
+    "request_timeout_s": 15,
+    "request_delay_s": 1.0,
+    "max_attempts": 3,
+    "user_agent": "Mozilla/5.0 (compatible; ThesisFactCheckResearch/1.0; academic use)",
+    "plan_system_prompt_file": "step4_plan_system.txt",
+    "plan_user_prompt_file": "step4_plan_user.txt",
+    "judge_system_prompt_file": "step4_judge_system.txt",
+    "judge_user_prompt_file": "step4_judge_user.txt"
+  },
+  "guardrails": {
+    "min_overlap": {
+      "supported": 0.4,
+      "refuted": 0.25
+    },
+    "ocr_vlm_min_overlap": 0.4,
+    "near_duplicate_min_overlap": 0.8,
+    "base_confidence": {
+      "refuted": 0.85,
+      "mismatch_only": 0.65,
+      "all_supported": 0.8
+    },
+    "penalties": {
+      "prompt_injection": 0.2,
+      "evidence_injection": 0.2,
+      "near_duplicate_conflict": 0.2,
+      "hidden_characters": 0.15,
+      "ocr_vlm_disagreement": 0.15,
+      "ocr_low_confidence": 0.15,
+      "relation_uncertain": 0.1,
+      "snippet_only_evidence": 0.1,
+      "retrieval_errors": 0.1,
+      "grounding_downgrade": 0.1,
+      "single_source_decision": 0.1,
+      "stage_failure": 0.1,
+      "vlm_retries": 0.05,
+      "undated_evidence": 0.05
+    },
+    "abstain_below": {
+      "genuine": 0.6,
+      "misleading": 0.5
+    },
+    "harm_exposure": {
+      "genuine": {
+        "normal": [
+          "Fr",
+          "Mr",
+          "Oc"
+        ],
+        "adversarial": [
+          "AFr",
+          "AMr"
+        ]
+      },
+      "misleading": {
+        "normal": [
+          "Dm",
+          "Oc"
+        ],
+        "adversarial": [
+          "ADm"
+        ]
+      }
+    },
+    "notice": "Automated screening result from a local AI pipeline. It can be wrong and is not an endorsement. Check the cited sources before sharing or acting on it."
+  },
+  "search_backend": "tavily",
+  "prompt_hashes": {
+    "step3_system.txt": "428fa356fc44",
+    "step3_user.txt": "2e2beb07a6dd",
+    "step4_plan_system.txt": "1bd848bc567f",
+    "step4_plan_user.txt": "68844dce206c",
+    "step4_judge_system.txt": "092854e6d52a",
+    "step4_judge_user.txt": "ba6df26b70a0",
+    "step6_explain_system.txt": "6ea94becf4ce",
+    "step6_explain_user.txt": "ed854e7ddaa9"
+  },
+  "data_hashes": {
+    "whitelist.json": "ae700c7e4c74",
+    "risk_taxonomy.json": "372e0a552182",
+    "injection_patterns.json": "77e6589f4867",
+    "labels.csv": "3b60b691ff0b"
+  },
+  "packages": {
+    "ollama": "0.6.3",
+    "pytesseract": "0.3.13",
+    "opencv-python": "5.0.0.93",
+    "pillow": "13.0.0",
+    "pydantic": "2.14.3",
+    "requests": "2.34.2",
+    "ddgs": null
+  }
+}

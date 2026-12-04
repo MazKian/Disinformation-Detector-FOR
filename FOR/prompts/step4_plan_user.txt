@@ -1,0 +1,8 @@
+Prepare this claim for fact-checking.
+
+[[CLAIM_START]]
+{{CLAIM}}
+[[CLAIM_END]]
+
+The post appeared to use the branding of: {{IMITATED_SOURCE}}
+If this is not "none" and the claim is attributed to that outlet or agency, include its name in one query.

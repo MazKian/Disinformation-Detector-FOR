@@ -1,0 +1,12 @@
+ollama
+pytesseract
+opencv-python
+pillow
+requests
+beautifulsoup4
+pydantic
+pandas
+numpy
+scipy
+statsmodels
+ddgs

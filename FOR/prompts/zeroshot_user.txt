@@ -1,0 +1,6 @@
+Here is a Facebook post. The image is attached.
+
+Caption:
+{{CAPTION}}
+
+Is this post genuine or misleading?

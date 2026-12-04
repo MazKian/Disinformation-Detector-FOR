@@ -1,0 +1,2 @@
+﻿post_id,ground_truth,verdict,verdict_before_gate,gate,confidence,basis,risk_factors,hazards,harms_exposed,harms_prevented,flags
+post001,genuine,needs_human_review,needs_human_review,insufficient_basis,,,,,,,

@@ -1,0 +1,5 @@
+Write the explanation for this fact-check result.
+
+[[FACTS_START]]
+{{FACTS}}
+[[FACTS_END]]

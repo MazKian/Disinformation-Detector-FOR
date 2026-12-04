@@ -1,0 +1,8 @@
+class ZeroShotOutput(BaseModel):
+    # reasoning first, so the label follows the explanation
+    explanation: str = Field(description="2 to 4 sentences of reasoning")
+    verdict: Literal["genuine", "misleading"]
+
+
+class ExplanationOut(BaseModel):
+    explanation: str

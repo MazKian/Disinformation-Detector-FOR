@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {"domain": "verafiles.org", "name": "VERA Files", "group": "factcheck"},
+    {"domain": "tsek.ph", "name": "Tsek.ph", "group": "factcheck"},
+    {"domain": "factcheck.afp.com", "name": "AFP Fact Check", "group": "factcheck"},
+
+    {"domain": "rappler.com", "name": "Rappler", "group": "news"},
+    {"domain": "gmanetwork.com", "name": "GMA News", "group": "news"},
+    {"domain": "inquirer.net", "name": "Philippine Daily Inquirer", "group": "news"},
+    {"domain": "philstar.com", "name": "The Philippine Star", "group": "news"},
+    {"domain": "abs-cbn.com", "name": "ABS-CBN News", "group": "news"},
+    {"domain": "mb.com.ph", "name": "Manila Bulletin", "group": "news"},
+    {"domain": "bworldonline.com", "name": "BusinessWorld", "group": "news"},
+    {"domain": "pna.gov.ph", "name": "Philippine News Agency", "group": "news"},
+
+    {"domain": "deped.gov.ph", "name": "DepEd", "group": "government"},
+    {"domain": "doh.gov.ph", "name": "Department of Health", "group": "government"},
+    {"domain": "pco.gov.ph", "name": "Presidential Communications Office", "group": "government"},
+    {"domain": "pcoo.gov.ph", "name": "Presidential Communications Office (old domain)", "group": "government"},
+    {"domain": "officialgazette.gov.ph", "name": "Official Gazette", "group": "government"},
+    {"domain": "comelec.gov.ph", "name": "COMELEC", "group": "government"},
+    {"domain": "senate.gov.ph", "name": "Senate of the Philippines", "group": "government"},
+    {"domain": "pagasa.dost.gov.ph", "name": "PAGASA", "group": "government"},
+    {"domain": "phivolcs.dost.gov.ph", "name": "PHIVOLCS", "group": "government"}
+  ]
+}

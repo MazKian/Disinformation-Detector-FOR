@@ -1,0 +1,32 @@
+{
+  "verdict": "needs_human_review",
+  "verdict_before_gate": "needs_human_review",
+  "gate": "insufficient_basis",
+  "abstain_reason": "Some claims lacked enough evidence to decide.",
+  "aggregation_reason": "Some claims lacked enough evidence to decide.",
+  "basis": null,
+  "confidence": null,
+  "risk_register": {
+    "risk_factors": [],
+    "hazardous_situations": [],
+    "harms_exposed": [],
+    "harms_prevented_by_gate": [],
+    "adversarial_signals": []
+  },
+  "flags": [],
+  "injection_hits": [],
+  "ocr_vlm_overlap": 0.91,
+  "ocr_mean_conf": 69.7,
+  "claims": [
+    {
+      "claim": "Executive Secretary Ralph Recto will head the first-ever National AI Council.",
+      "model_verdict": "not_enough_evidence",
+      "final_verdict": "not_enough_evidence",
+      "cited_evidence_ids": [],
+      "grounding_notes": []
+    }
+  ],
+  "notice": "Automated screening result from a local AI pipeline. It can be wrong and is not an endorsement. Check the cited sources before sharing or acting on it.",
+  "post_id": "post001",
+  "ground_truth": "genuine"
+}

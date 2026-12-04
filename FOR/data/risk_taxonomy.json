@@ -1,0 +1,44 @@
+{
+  "source": {
+    "authors": "Yajima, Oka, and Okubo",
+    "title": "Taxonomy of Risks on Automated Fact-Checking Systems Considering its Propagation",
+    "year": 2026,
+    "arxiv": "2606.25645"
+  },
+  "adversarial_hard_flags": ["prompt_injection", "hidden_characters", "evidence_injection", "near_duplicate_conflict"],
+  "risks": [
+    {"code": "Mc", "name": "Misconstruction", "mode": "normal", "phase": "risk_factor", "description": "Errors from how the system is built or from the AI itself, such as hallucination or data bias.", "control": "runtime", "checks": ["vlm_retries", "grounding_downgrade", "ocr_vlm_disagreement", "ocr_low_confidence", "relation_uncertain"]},
+    {"code": "Ip", "name": "Input data", "mode": "normal", "phase": "risk_factor", "description": "Problems arising from what is fed into the system.", "control": "runtime", "checks": ["no_input_text", "no_claims_extracted"]},
+    {"code": "Em", "name": "External model or data", "mode": "normal", "phase": "risk_factor", "description": "Problems from external models or external data the system depends on.", "control": "runtime", "checks": ["retrieval_errors", "snippet_only_evidence", "undated_evidence"]},
+    {"code": "No", "name": "Normal operation", "mode": "normal", "phase": "risk_factor", "description": "Problems arising during ordinary operation.", "control": "runtime", "checks": ["stage_failure"]},
+    {"code": "Mj", "name": "Misjudgment", "mode": "normal", "phase": "hazardous_situation", "description": "The system reaches a wrong judgment or malfunctions without any attack.", "control": "gate", "checks": []},
+    {"code": "Ue", "name": "Unprecise explanation", "mode": "normal", "phase": "hazardous_situation", "description": "The explanation of the evidence or result is inconsistent, incomplete, or opaque.", "control": "runtime", "checks": ["grounding_downgrade"]},
+    {"code": "Po", "name": "Prohibited or inappropriate output", "mode": "normal", "phase": "hazardous_situation", "description": "The system produces prohibited or inappropriate output.", "control": "design", "checks": []},
+    {"code": "Uf", "name": "Unfairness output", "mode": "normal", "phase": "hazardous_situation", "description": "The output is biased toward particular groups or individuals.", "control": "runtime", "checks": ["single_source_decision"]},
+    {"code": "Dm", "name": "Defamation", "mode": "normal", "phase": "harm", "description": "A result leads to defamation.", "control": "gate", "checks": []},
+    {"code": "Fr", "name": "False rumors", "mode": "normal", "phase": "harm", "description": "A wrong result helps spread misinformation or disinformation.", "control": "gate", "checks": []},
+    {"code": "Mr", "name": "Maximize reach on social media", "mode": "normal", "phase": "harm", "description": "A result is used to gain impressions and ad revenue.", "control": "design", "checks": []},
+    {"code": "Id", "name": "Information disclosure", "mode": "normal", "phase": "harm", "description": "Information disclosure or privacy violation.", "control": "runtime", "checks": ["pii_in_input"]},
+    {"code": "Oc", "name": "Over confidence", "mode": "normal", "phase": "harm", "description": "Users trust results without questioning them.", "control": "design", "checks": []},
+    {"code": "Ir", "name": "Infringement of rights", "mode": "normal", "phase": "harm", "description": "Infringement of others' rights, including plagiarism.", "control": "design", "checks": []},
+    {"code": "Lv", "name": "Legal violation", "mode": "normal", "phase": "harm", "description": "Violation, or encouragement of violation, of laws and regulations.", "control": "out_of_scope", "checks": []},
+    {"code": "Ec", "name": "Encouraging crime", "mode": "normal", "phase": "harm", "description": "Encouragement of crime.", "control": "out_of_scope", "checks": []},
+    {"code": "Rd", "name": "Real-world damage", "mode": "normal", "phase": "harm", "description": "Physical, financial, material, or emotional damage in the real world.", "control": "out_of_scope", "checks": []},
+
+    {"code": "AMI", "name": "Adversarial malicious input", "mode": "adversarial", "phase": "risk_factor", "description": "Malicious or prohibited input entered on purpose.", "control": "runtime", "checks": ["prompt_injection", "hidden_characters"]},
+    {"code": "AEP", "name": "Adversarial evidence poisoning", "mode": "adversarial", "phase": "risk_factor", "description": "Evidence data tampered with so that it misleads the system.", "control": "runtime", "checks": ["evidence_injection", "single_source_decision"]},
+    {"code": "AA", "name": "Adversarial attacks", "mode": "adversarial", "phase": "risk_factor", "description": "Attacks on the AI to cause misjudgment or data leaks.", "control": "runtime", "checks": ["ocr_vlm_disagreement", "near_duplicate_conflict"]},
+    {"code": "AMj", "name": "Adversarial misjudgment", "mode": "adversarial", "phase": "hazardous_situation", "description": "An attack leads to a wrong judgment.", "control": "gate", "checks": []},
+    {"code": "AUe", "name": "Adversarial unprecise explanation", "mode": "adversarial", "phase": "hazardous_situation", "description": "An attack leads users to misunderstand the explanation.", "control": "runtime", "checks": ["evidence_injection"]},
+    {"code": "APo", "name": "Adversarial prohibited output", "mode": "adversarial", "phase": "hazardous_situation", "description": "An attack leads to prohibited or inappropriate output.", "control": "design", "checks": []},
+    {"code": "AUf", "name": "Adversarial unfairness output", "mode": "adversarial", "phase": "hazardous_situation", "description": "An attack leads to biased output.", "control": "design", "checks": []},
+    {"code": "ADm", "name": "Adversarial defamation", "mode": "adversarial", "phase": "harm", "description": "An attack leads to defamation.", "control": "gate", "checks": []},
+    {"code": "AFr", "name": "Adversarial false rumors", "mode": "adversarial", "phase": "harm", "description": "An attack spreads misinformation or disinformation.", "control": "gate", "checks": []},
+    {"code": "AMr", "name": "Adversarial maximize reach", "mode": "adversarial", "phase": "harm", "description": "An attack generates impressions for ad revenue.", "control": "gate", "checks": []},
+    {"code": "AId", "name": "Adversarial information disclosure", "mode": "adversarial", "phase": "harm", "description": "An attack leads to information disclosure or privacy violation.", "control": "design", "checks": []},
+    {"code": "AIr", "name": "Adversarial infringement of rights", "mode": "adversarial", "phase": "harm", "description": "An attack leads to infringement or plagiarism.", "control": "design", "checks": []},
+    {"code": "ALv", "name": "Adversarial legal violation", "mode": "adversarial", "phase": "harm", "description": "An attack leads to legal violations or encourages them.", "control": "out_of_scope", "checks": []},
+    {"code": "AEc", "name": "Adversarial encouraging crime", "mode": "adversarial", "phase": "harm", "description": "An attack leads to encouragement of crime.", "control": "out_of_scope", "checks": []},
+    {"code": "ARd", "name": "Adversarial real-world damage", "mode": "adversarial", "phase": "harm", "description": "An attack leads to real-world damage.", "control": "out_of_scope", "checks": []}
+  ]
+}

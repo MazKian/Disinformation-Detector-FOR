@@ -1,0 +1,2 @@
+﻿post_id,attempts,claim_count,error,imitated_source,mismatch_flag,output_tokens,prompt_tokens,relation,seconds,status
+post001,1,1,,BITPINAS,False,190,1957,consistent,57.03,ok
